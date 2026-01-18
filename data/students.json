@@ -1,0 +1,30 @@
+[
+    {
+        "id": "696ce25399d63",
+        "name": "Mahamud Hasan",
+        "email": "mahamud@example.com",
+        "phone": "01785534599",
+        "status": "Active"
+    },
+    {
+        "id": "696ce28587198",
+        "name": "Abdul Karim",
+        "email": "akarim@xyz.com",
+        "phone": "+880 1234567890",
+        "status": "Inactive"
+    },
+    {
+        "id": "696ce2bbaf15a",
+        "name": "Hasna Hena Parul",
+        "email": "parulhh@mango.com",
+        "phone": "+880 9863451234",
+        "status": "On Leave"
+    },
+    {
+        "id": "696ce2e9da67d",
+        "name": "Khan Bahadur",
+        "email": "bahadurk@gobor.info",
+        "phone": "+1 888 000 9999",
+        "status": "Graduated"
+    }
+]
